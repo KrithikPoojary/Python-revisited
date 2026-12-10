@@ -38,4 +38,5 @@ s= "krithik" , "is" , "good" , "boy"
 print("-".join(s))
 
 
-print("kri\nthik" ,  "\"hello\"") 
+
+print("kri\nthik" ,  "\"hello\"")
