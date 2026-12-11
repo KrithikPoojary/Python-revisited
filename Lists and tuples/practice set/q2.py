@@ -14,8 +14,7 @@ e = input("Enter the Marks of students: ")
 l.append(e)
 f = input("Enter the Marks of students: ")
 l.append(f)
-g = input("Enter the Marks of students: ")
-l.append(g)
+
 
 l.sort()
 print(l)
