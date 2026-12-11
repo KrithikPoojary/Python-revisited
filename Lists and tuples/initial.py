@@ -28,8 +28,22 @@ l1.extend(l2)
 print(l1)
 # 8) index method
 print(l1.index("krithik"))
-
+# print(len(l1))
 
 
 a = ()
 print(type(a))
+
+a =  (1 , 2,3,4,4,45,55,67,676)
+# methods of tuples
+
+# count method 
+print(a.count(4))
+# index method 
+print(a.index(4))
+# len method 
+print(len(a))
+# indexing method 
+print(a[2])
+# membership method 
+print(2 in a)
