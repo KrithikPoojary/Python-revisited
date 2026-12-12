@@ -22,4 +22,4 @@ d.update({e : l4})
 print(d)
 
 
-#Nothing will hapen extra it will just simply add as it is .
+#The occurence of repeated name will be once only.
