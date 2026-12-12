@@ -7,4 +7,4 @@ print(s)
 
 
 
-# We cant , bcos there is no way to change item in set , and cant add list in set
+# We cant , bcos there is no way to change item in set , and cant add list in set.
