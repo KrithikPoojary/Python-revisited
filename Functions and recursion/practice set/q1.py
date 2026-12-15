@@ -1,3 +1,5 @@
+# Write a program using function to find greatest of three number.
+
 def great(a , b, c ):
     if a > b and a >c :
         print(a ,"is greater")
