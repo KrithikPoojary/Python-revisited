@@ -28,3 +28,18 @@ def marks(a=33,b=55,c=98):
 
 
 marks()
+
+# Recursion 
+
+# so recursion is a function that call it self
+
+def  factorial(n):
+    if n == 0 or n ==1 :
+        return 1
+    else:
+        return n * factorial(n-1)
+    
+
+
+
+print(factorial(6))
