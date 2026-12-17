@@ -9,9 +9,15 @@ print("Run to get HI score")
 a = random.randint(1,100)
 
 def game(a):
-    with open('Hi_score.txt') as f:
-        a = f.readline()
-        
+    with open('Hi_score.txt', 'w') as f:
+        b = f.readline()
+        if a > b:
+            c = f.write(a)
+        else:
+            pass
+
+game(a)
+
 
 
 
