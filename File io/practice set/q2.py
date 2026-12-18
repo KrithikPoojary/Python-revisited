@@ -5,17 +5,23 @@
 
 import random
 
-print("Run to get HI score")
+
 a = random.randint(1,100)
 
 def game(a):
-    with open('Hi_score.txt', 'w') as f:
-        b = f.readline()
-        if a > b:
-            c = f.write(a)
+    print("In the game")
+    with open('Hi_score.txt') as f:
+        b = f.read()
+        if b != "":
+            b = int(b)
         else:
-            pass
-
+            b = 0
+        
+    print(f"Your score is {a}")
+    if a > b:
+        with open('Hi_score.txt' , 'w') as g:
+            g.write(str(a))
+            return a
 game(a)
 
 
