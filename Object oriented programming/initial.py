@@ -49,6 +49,6 @@ class patient():
         self.gender = gender
         self.height = height
 
-        print(f"The pateint name is {self.name} , and the gender is {self.gender}")
+        print(f"The patient name is {self.name} , and the gender is {self.gender}")
 
-z = patient('aman' , 'male' , 87.8) 
+z = patient('aman' , 'male' , 87.8)
