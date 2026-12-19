@@ -3,7 +3,14 @@
 
 class employee:
     salary = 120000
-    language = 'python'
+    language = 'python' #This is class attribute.
 
 a = employee()
+a.language = 'java'     #This is instance attribute.
 print(a.salary , a.language)
+
+
+# Instance attribute take preference over the class attribute
+
+
+
