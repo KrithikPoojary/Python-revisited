@@ -32,3 +32,14 @@ class p(a , b):
 x = p
 print(x.f , x.g , x.c)
 
+# multi-level inheritance
+
+class q:
+    s = 8
+class w(q):
+    f = 3
+class e(w):
+    l = 4
+
+z = e
+print(e.s , e.f , e.l)
