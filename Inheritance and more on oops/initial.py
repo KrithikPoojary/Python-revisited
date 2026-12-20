@@ -1,0 +1,21 @@
+# there are three type of inheritance.
+
+# 1 - single inheritance
+class employee:
+
+    company = 'capgi'
+    emp1 = 'jon'
+    emp2 = 'sam'
+
+class programmer(employee):
+    lang1 = 'py'
+    lang2 = 'java'
+    def prof(self):
+        print(f"{self.company} is the company where both {self.emp1} and {self.emp2} work\nWith the programming of {self.lang1} and {self.lang2}")
+
+
+x = programmer()
+# x.prof()
+
+# 2 - multiple inheritance
+
