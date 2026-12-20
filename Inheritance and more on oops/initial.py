@@ -43,3 +43,46 @@ class e(w):
 
 z = e
 print(e.s , e.f , e.l)
+
+# super method
+
+class employee:
+    company = "Toranto"
+    name1 = "krithik"
+    name2 = "sarvesh"
+    salary_name1 = "12L"
+    salary_name2 = "12k"
+    color_name1 = "white"
+    color_name2 = "black"
+    def identity(self):
+        print(f"The name of 1st employe in {self.company} is {self.name1}\nAnd 2nd employe is {self.name2}")
+        print(f"The salary of {self.name2} is {self.salary_name2} and {self.name1} is {self.salary_name1}")
+        print(f"Lol and tha color of {self.name2} is {self.color_name2}")
+        print(f"Tha color of {self.name1} is {self.color_name1}")
+    def __init__(self):
+        print("constructor of employee-")
+class number(employee):
+    number1 = 9989821932
+    number2 = 8104038738
+    def __init__(self):
+        super().__init__()    # here supper().__init__() class its parent constructor
+        print("constructor of number-")
+class programmer(number):
+    language1 = "Python"
+    language2 = "Javascript"
+    def language(self):
+        print(f"The language of {self.name1} is {self.language1} and {self.name2} is {self.language2}")
+    def number(self):
+        print(f"The number of {self.name1} is {self.number1} and {self.name2} is {self.number2}")
+    def __init__(self):
+        super().__init__()      # here supper().__init__() class its parent constructor
+        print("constructor of language-")
+
+
+# job = employee()
+# job.identity()
+
+skill = programmer()
+skill.language()
+skill.number()
+skill.identity()
