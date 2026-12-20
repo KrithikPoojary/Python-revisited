@@ -19,3 +19,16 @@ x = programmer()
 
 # 2 - multiple inheritance
 
+class a:
+    f = 1
+
+class b:
+    g = 2
+
+class p(a , b):
+    c = 3
+
+
+x = p
+print(x.f , x.g , x.c)
+
