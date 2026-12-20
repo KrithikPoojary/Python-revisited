@@ -86,3 +86,19 @@ skill = programmer()
 skill.language()
 skill.number()
 skill.identity()
+
+
+
+# classmethod
+
+
+
+class ee:
+    h = 77
+    @classmethod
+    def val(self):
+        print(self.h)
+
+m = ee
+m.h = 55
+m.val()
